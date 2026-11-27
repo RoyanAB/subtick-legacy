@@ -10,9 +10,7 @@ import net.minecraft.util.Tickable;
 import net.minecraft.util.math.BlockPos;
 import org.apache.commons.lang3.tuple.Triple;
 
-import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.List;
 
 public class BlockEntityQueue extends TickingQueue {
 

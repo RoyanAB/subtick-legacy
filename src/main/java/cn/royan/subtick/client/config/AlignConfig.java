@@ -1,14 +1,14 @@
 package cn.royan.subtick.client.config;
 
 import com.google.common.collect.ImmutableList;
-import malilib.config.value.BaseOptionListConfigValue;
+import malilib.config.value.BaseOptionConfigValue;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.render.Window;
 
 import java.util.HashMap;
 import java.util.Map;
 
-public class AlignConfig extends BaseOptionListConfigValue {
+public class AlignConfig extends BaseOptionConfigValue {
 	public static final AlignConfig
 		TOP_LEFT = new AlignConfig(0, 0, "top_left", "subtick.client.align.top_left"),
 		TOP = new AlignConfig(1, 0, "top", "subtick.client.align.top"),

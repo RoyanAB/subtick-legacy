@@ -18,7 +18,7 @@ public class CarpetServerMixin {
 		)
 	)
 	private static Command wrapRegisterCarpetCommands(CommandRegistry instance, Command command, Operation<Command> original) {
-		if(command instanceof carpet.commands.TickCommand)
+		if (command instanceof carpet.commands.TickCommand)
 			return null;
 		return original.call(instance, command);
 	}

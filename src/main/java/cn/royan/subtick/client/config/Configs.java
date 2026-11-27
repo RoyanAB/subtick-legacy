@@ -28,7 +28,7 @@ public class Configs {
 		NEW_DEPTH = new ColorConfig("newDepth", "#FF00FFFF", "Text color for depth of newly scheduled things"),
 		SEPARATOR = new ColorConfig("separator", "#80FFFFFF", "Color for separating elements in the HUD"),
 		POSITION = new ColorConfig("position", "#80FF0000", "Color for indicating the position in the HUD");
-	public static final OptionListConfig<AlignConfig> HUD_ALIGNMENT = new OptionListConfig("hudAlignment", AlignConfig.TOP, AlignConfig.VALUES);
+	public static final OptionConfig<AlignConfig> HUD_ALIGNMENT = new OptionConfig<>("hudAlignment", AlignConfig.TOP, AlignConfig.VALUES);
 	public static final IntegerConfig
 		HUD_OFFSET_X = new IntegerConfig("hudOffsetX", 0, "X offset for the HUD"),
 		HUD_OFFSET_Y = new IntegerConfig("hudOffsetY", 0, "Y offset for the HUD"),

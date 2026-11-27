@@ -29,14 +29,14 @@ import java.util.List;
 public class OnlineMappingProvider {
 	private static final Logger LOGGER = SubtickMod.LOGGER;
 	public static final String MINECRAFT_VERSION = FabricLoader.getInstance().getRawGameVersion();
-	public static final String YARN_META_URL = "https://meta.ornithemc.net/v3/versions/feather/" + MINECRAFT_VERSION;
-	public static final String YARN_MAPPING_URL_BASE = "https://maven.ornithemc.net/releases/net/ornithemc/feather/";
+	public static final String YARN_META_URL = "https://meta.ornithemc.net/v3/versions/gen2/feather/" + MINECRAFT_VERSION;
+	public static final String YARN_MAPPING_URL_BASE = "https://maven.ornithemc.net/releases/net/ornithemc/feather-gen2/";
 	public static final String MAPPINGS_JAR_LOCATION = "mappings/mappings.tiny";
 	public static final String STORAGE_DIRECTORY = String.format("./config/%s/mapping/", SubtickMod.MOD_ID);
-	public static final String YARN_VERSION_CACHE_FILE = STORAGE_DIRECTORY + "yarn_version.json";
+	public static final String YARN_VERSION_CACHE_FILE = STORAGE_DIRECTORY + "feather_gen2_version.json";
 
 	private static String getMappingFileName(String yarnVersion) {
-		return String.format("feather-%s-v2", yarnVersion);
+		return String.format("feather-gen2-%s-v2", yarnVersion);
 	}
 
 	private static String getMappingFileNameFull(String yarnVersion) {

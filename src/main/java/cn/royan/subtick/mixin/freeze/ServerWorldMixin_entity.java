@@ -20,7 +20,6 @@ import net.minecraft.world.chunk.WorldChunk;
 import net.minecraft.world.dimension.Dimension;
 import net.minecraft.world.storage.WorldStorage;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
@@ -40,7 +39,7 @@ public abstract class ServerWorldMixin_entity extends World implements ITickHand
 			target = "Lnet/minecraft/world/World;tickEntities()V"
 		)
 	)
-	public void splitTickEntities(World instance){
+	public void splitTickEntities(World instance) {
 		this.profiler.push("entities");
 		if (tickHandler().shouldTick((ServerWorld) (Object) this, TickPhase.GLOBAL_ENTITY)) {
 			this.tickGlobalEntities();

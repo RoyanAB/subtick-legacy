@@ -3,6 +3,7 @@ package cn.royan.subtick.client.render.shape;
 import cn.royan.subtick.client.render.interfaces.Quad;
 import malilib.util.data.Color4f;
 import net.minecraft.client.render.vertex.BufferBuilder;
+
 import java.util.Objects;
 
 public class QuadCuboid implements Quad {

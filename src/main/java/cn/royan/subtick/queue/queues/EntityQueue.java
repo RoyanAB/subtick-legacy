@@ -26,7 +26,7 @@ public class EntityQueue extends TickingQueue {
 		super.start(level);
 		queue.clear();
 		for (Entity e : level.entities)
-				queue.add(new QueueElement(e));
+			queue.add(new QueueElement(e));
 		List<Entity> thisTickEntity = new ArrayList<>(level.entities);
 		iterator = thisTickEntity.iterator();
 	}
